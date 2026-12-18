@@ -1,0 +1,24 @@
+# Build files
+target/
+*.class
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.launch
+*.jks
+*.p12
+
+# Database backups
+*.backup
+*.dump
+*.sql.gz
+
+# Temporary development backups
+backup_before_mfa_removal/
+
+# Eclipse local workspace
+.metadata/
